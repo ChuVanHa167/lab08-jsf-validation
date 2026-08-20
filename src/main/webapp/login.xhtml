@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="jakarta.faces.html">
+<h:head>
+    <title>Đăng nhập JSF</title>
+</h:head>
+<h:body>
+    <h2>Đăng nhập bằng JSF</h2>
+
+    <h:form>
+        <h:messages globalOnly="true" style="color:red"/>
+
+        <p>
+            Tài khoản:
+            <h:inputText value="#{loginBean.username}" required="true"
+                         requiredMessage="Vui lòng nhập tài khoản"/>
+        </p>
+
+        <p>
+            Mật khẩu:
+            <h:inputSecret value="#{loginBean.password}" required="true"
+                           requiredMessage="Vui lòng nhập mật khẩu"/>
+        </p>
+
+        <h:commandButton value="Đăng nhập"
+                         action="#{loginBean.login}"/>
+    </h:form>
+
+    <p>Tài khoản mẫu: <b>admin / 123456</b></p>
+</h:body>
+</html>
